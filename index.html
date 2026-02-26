@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanga bosish o‘yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+    <div class="container">
+        <!-- Counter tugma ichida, shadow JS orqali -->
+        <button class="count" id="counterDisplay">0</button>
+    </div>
+
+    <div class="controls">
+        <button id="restartBtn">Restart</button>
+        <div class="step-selector">
+            <label><input type="radio" name="step" value="1" checked> +1</label>
+            <label><input type="radio" name="step" value="10"> +10</label>
+            <label><input type="radio" name="step" value="100"> +100</label>
+        </div>
+    </div>
+
+    <div class="coin">
+        <img id="coinImage" src="./Без названия (1).png" alt="Tanga" loading="lazy">
+    </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
